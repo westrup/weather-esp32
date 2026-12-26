@@ -1,0 +1,33 @@
+esphome:
+  name: weather-eko
+
+esp32:
+  board: esp32-s3-devkitc-1
+  framework:
+    type: esp-idf
+
+logger:
+  hardware_uart: USB_SERIAL_JTAG
+  level: DEBUG
+
+i2c:
+  sda: GPIO2
+  scl: GPIO1
+  scan: true
+
+sensor:
+  - platform: sht3xd
+    address: 0x44
+    temperature:
+      name: "Temperatur"
+    humidity:
+      name: "Luftfuktighet"
+    update_interval: 10s
+
+  - platform: qmp6988
+    address: 0x70
+    pressure:
+      name: "Lufttryck"
+    temperature:
+      name: "Temperatur tryckgivare"
+    update_interval: 10s
