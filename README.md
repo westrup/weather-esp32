@@ -62,3 +62,32 @@ Completed on December 27, 2026.
 - Sensor operation and Wi-Fi reconnection verified after reboot.
 
 Next milestone: MQTT integration.
+
+## Milestone v0.3.0 – MQTT integration
+
+Completed on December 27, 2026.
+
+- Mosquitto 2.0.22 installed on Carbon.
+- MQTT username and password authentication.
+- Credentials stored in local secrets.yaml.
+- MQTT topic prefix: weather/eko.
+- Temperature, humidity and pressure published every 10 seconds.
+- Online/offline status and remote debug logging.
+- MQTT firmware deployed successfully via FOTA in 15.23 seconds.
+- Real sensor measurements received using mosquitto_sub.
+
+MQTT topics:
+
+- weather/eko/sensor/temperatur/state
+- weather/eko/sensor/luftfuktighet/state
+- weather/eko/sensor/lufttryck/state
+- weather/eko/sensor/temperatur_tryckgivare/state
+- weather/eko/status
+- weather/eko/debug
+
+Current limitations:
+- MQTT broker temporarily running on Carbon.
+- MQTT transport not yet encrypted.
+- No historical data storage.
+
+Next milestone: time-series database and weather dashboard.

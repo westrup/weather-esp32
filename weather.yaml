@@ -39,3 +39,10 @@ wifi:
 ota:
   - platform: esphome
     password: !secret ota_password
+
+mqtt:
+  broker: !secret mqtt_broker
+  username: !secret mqtt_username
+  password: !secret mqtt_password
+  topic_prefix: weather/eko
+  discovery: false
