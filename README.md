@@ -46,3 +46,19 @@ December 26, 2026:
 
 A battery-powered weather station at the jetty,
 approximately 70 meters from the house at Eko.
+
+## Milestone v0.2.0 – Wi-Fi and FOTA
+
+Completed on December 27, 2026.
+
+- Wi-Fi connectivity on 2.4 GHz.
+- DHCP and mDNS verified.
+- Credentials stored in local secrets.yaml.
+- ESPHome OTA protocol v2, TCP port 3232.
+- First successful wireless firmware update.
+- Firmware size: 694336 bytes.
+- Compressed transfer: 482652 bytes.
+- Total update time: 11.56 seconds.
+- Sensor operation and Wi-Fi reconnection verified after reboot.
+
+Next milestone: MQTT integration.
